@@ -1,0 +1,15 @@
+{
+  "data_dir": "data",
+  "initial_period": "max",
+  "interval": "1d",
+  "limit": 20,
+  "log_dir": "logs",
+  "selected_tickers": [
+    "ABEQ",
+    "PID",
+    "QQQ",
+    "SPY"
+  ],
+  "selection_mode": "selected",
+  "show_volume": true
+}

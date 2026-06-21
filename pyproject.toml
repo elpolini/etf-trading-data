@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etf-trading-data"
+version = "0.1.0"
+description = "ETF market data toolkit with yfinance incremental downloads, Streamlit candlestick charts, and Nasdaq Trader metadata."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = [
+    "etf",
+    "trading",
+    "market-data",
+    "finance",
+    "quant",
+    "streamlit",
+    "yfinance",
+    "plotly",
+    "technical-analysis",
+    "candlestick",
+]
+dependencies = [
+    "requests",
+    "pandas",
+    "yfinance",
+    "streamlit",
+    "plotly",
+]
+
+[project.scripts]
+etf-data = "etf_trading_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
